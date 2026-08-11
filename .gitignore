@@ -1,0 +1,13 @@
+# Test and coverage artifacts
+*.test
+*.out
+
+# Built binaries (prefer `go run`; use bin/ if you ever `go build -o`)
+bin/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
