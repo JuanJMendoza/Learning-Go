@@ -1,6 +1,6 @@
 # Learning Go — Notes & Exercises
 
-Notes and code written while working through *Learning Go, 2nd Edition* by Jon Bodner (O'Reilly).
+Notes and code written while working through _Learning Go, 2nd Edition_ by Jon Bodner (O'Reilly).
 
 ## Layout
 
@@ -14,7 +14,7 @@ Chapter 10 demos require standalone modules; nested `go.mod` dirs there are excl
 
 ## Progress
 
-- [ ] Ch 1: Setting Up Your Go Environment — `ch01-setup/`
+- [x] Ch 1: Setting Up Your Go Environment — `ch01-setup/`
 - [ ] Ch 2: Predeclared Types and Declarations — `ch02-predeclared-types/`
 - [ ] Ch 3: Composite Types — `ch03-composite-types/`
 - [ ] Ch 4: Blocks, Shadows, and Control Structures — `ch04-blocks-shadows-control/`
